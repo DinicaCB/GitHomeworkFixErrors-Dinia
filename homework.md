@@ -2,24 +2,27 @@
 
 ## 1. What is 2 + 2?
 
-5
+4
 
 ## 2. What is JavaScript?
 
-An exciting new play about coffee.
+JavaScript is a scripting language that enables you to create dynamically updating content, control multimedia, animate images, and pretty much everything else
 
 ## 3. What three problems does Git & GitHub solve?
 
-When people want to show off code to each other they can put it on GitHub
+Merge Conflicts: The Conundrum of Parallel Development.
+Solution: Communication and Regular Pulls.
+Protected Branches and Push Restrictions: Balancing Control and Collaboration.
+Solution: Pull Requests and Collaborative Workflows.
 
 ## 4. What happens when you `fork` a repository?
 
-You delete it
+you can make any changes you want to the code without affecting the original project.
 
 ## 5. What happens when you clone a repository?
 
-It send it to a friend
+you copy the repository from GitHub.com to your local machine.
 
 ## 6. What is a Pull Request?
 
-When you send a file over the internet
+A pull request is a proposal to merge a set of changes from one branch into another
